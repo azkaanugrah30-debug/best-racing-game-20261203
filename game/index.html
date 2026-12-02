@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MONSOON GP — Flooded Jakarta Becak Racing</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1420; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; background: #0a1420; cursor: pointer; }
+  #hint {
+    position: absolute; left: 10px; bottom: 8px; color: #9fd8ff; opacity: .75;
+    font: 12px/1.4 system-ui, sans-serif; pointer-events: none; text-shadow: 0 1px 2px #000;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">MONSOON GP — arrows / WASD drive &nbsp;·&nbsp; SPACE drift &nbsp;·&nbsp; SHIFT nitro &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
